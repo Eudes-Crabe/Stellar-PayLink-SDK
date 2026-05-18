@@ -27,7 +27,7 @@ export function Footer() {
               Invoice
             </Link>
             <Link
-              href="https://github.com/stellar-paylink/stellar-paylink-sdk"
+              href="https://github.com/Immex171/Stellar-PayLink-SDK"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-text-primary transition-colors"

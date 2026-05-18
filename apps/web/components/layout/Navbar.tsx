@@ -45,7 +45,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <Link
-            href="https://github.com/stellar-paylink/stellar-paylink-sdk"
+            href="https://github.com/Immex171/Stellar-PayLink-SDK"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-secondary text-sm !px-4 !py-2"

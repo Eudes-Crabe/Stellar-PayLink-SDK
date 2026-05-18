@@ -36,7 +36,7 @@ This project fills that gap:
 ### Run locally
 
 ```bash
-git clone https://github.com/stellar-paylink/stellar-paylink-sdk
+git clone https://github.com/Immex171/Stellar-PayLink-SDK
 cd stellar-paylink-sdk
 
 # Install all workspace dependencies
