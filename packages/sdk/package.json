@@ -1,0 +1,45 @@
+{
+  "name": "@stellar-paylink/sdk",
+  "version": "0.1.0",
+  "description": "Core TypeScript SDK for generating and parsing Stellar payment links and invoices.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "test": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "stellar",
+    "xlm",
+    "usdc",
+    "payment",
+    "invoice",
+    "sdk",
+    "blockchain"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.30",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.4.3"
+  },
+  "dependencies": {
+    "stellar-sdk": "^12.3.0"
+  }
+}

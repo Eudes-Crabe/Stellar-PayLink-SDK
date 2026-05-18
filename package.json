@@ -1,0 +1,32 @@
+{
+  "name": "stellar-paylink-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Stellar payment links, invoices, QR codes, and checkout — like Stripe Payment Links for Stellar.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "dev": "npm run dev --workspace=apps/web",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "stellar",
+    "blockchain",
+    "payments",
+    "xlm",
+    "usdc",
+    "payment-links",
+    "invoices",
+    "web3",
+    "open-source"
+  ],
+  "author": "Stellar PayLink SDK Contributors",
+  "license": "MIT"
+}
